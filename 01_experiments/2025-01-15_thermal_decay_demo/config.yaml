@@ -1,0 +1,46 @@
+# ============================================================================
+# THERMAL DECAY DEMONSTRATION EXPERIMENT
+# ============================================================================
+# Experiment: Copper thermal decay following Newton's law of cooling
+# Date: 2025-01-15
+# Operator: JJ
+# Purpose: Demonstrate complete pipeline from config to publication figure
+# ============================================================================
+
+metadata:
+  experiment_name: "copper_thermal_decay_demo"
+  operator: "JJ"
+  date: "2025-01-15"
+  thesis_section: "Chapter 3 - Thermal Characterization Methods"
+  description: "Demonstration of thermal decay analysis using Newton's law of cooling for copper sample"
+  status: "Complete"
+
+simulation:
+  material:
+    name: "copper"
+    k: 401.0                 # Thermal conductivity [W/m-K]
+    rho: 8960.0              # Density [kg/m^3]
+    Cp: 385.0                # Specific heat [J/kg-K]
+
+  temperature:
+    initial: 373.15          # 100°C in Kelvin
+    ambient: 293.15          # 20°C in Kelvin
+
+  time:
+    duration: 100            # Simulation duration [s]
+    timestep: 0.1            # Time step [s]
+
+  decay:
+    tau: 15.0                # Thermal relaxation time constant [s]
+
+plotting:
+  style: "thesis"
+  latex: false              # Set to true if LaTeX is installed
+  dpi: 300
+  save_formats: ["pdf", "png"]
+  title: "Copper Thermal Decay - Newton's Law of Cooling"
+
+output:
+  save_data: true
+  save_figures: true
+  save_metadata: true

@@ -1,0 +1,45 @@
+# ============================================================================
+# EXPERIMENT CONFIGURATION TEMPLATE
+# ============================================================================
+# Copy this template to your experiment directory and customize
+# File: config.yaml in 01_experiments/YYYY-MM-DD_experiment_name/
+# ============================================================================
+
+metadata:
+  experiment_name: "experiment_name"
+  operator: "JJ"
+  date: "2025-01-15"
+  thesis_section: "Chapter X - Section Name"
+  description: "Brief description of this experiment"
+  status: "Planning"  # Planning | In Progress | Complete | Deprecated
+
+simulation:
+  material:
+    name: "copper"           # Material from database or custom
+    k: 401.0                 # Thermal conductivity [W/m-K]
+    rho: 8960.0              # Density [kg/m^3]
+    Cp: 385.0                # Specific heat [J/kg-K]
+
+  temperature:
+    initial: 373.15          # Initial temperature [K]
+    ambient: 293.15          # Ambient temperature [K]
+
+  time:
+    duration: 100            # Total simulation time [s]
+    timestep: 0.1            # Time step [s]
+
+  geometry:
+    length: 0.1              # Sample length [m]
+    width: 0.01              # Sample width [m]
+    thickness: 0.001         # Sample thickness [m]
+
+plotting:
+  style: "thesis"            # thesis | journal | presentation
+  latex: true                # Enable LaTeX rendering
+  dpi: 300                   # Resolution for saved figures
+  save_formats: ["pdf", "png"]
+
+output:
+  save_data: true
+  save_figures: true
+  save_metadata: true

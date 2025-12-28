@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Data files (large experimental data)
+*.hdf5
+*.h5
+*.nc
+01_experiments/*/data/*.csv
+01_experiments/*/data/*.txt
+01_experiments/*/data/*.dat
+
+# Logs
+*.log
+01_experiments/*/logs/*.log
+
+# Generated figures (commit source code, not outputs)
+01_experiments/*/figures/*.png
+01_experiments/*/figures/*.pdf
+01_experiments/*/figures/*.svg
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep directory structure with .gitkeep
+!**/.gitkeep

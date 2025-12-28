@@ -1,0 +1,62 @@
+{
+    "Gold": {
+        "description": "Gold (Au) - Noble metal with strong plasmonic response",
+        "optical": {
+            "wavelength": [400, 500, 600, 700, 800, 900, 1000],
+            "n": [1.44, 0.82, 0.18, 0.15, 0.14, 0.13, 0.13],
+            "k": [1.89, 2.14, 3.15, 4.08, 5.13, 6.35, 7.65],
+            "reference": "Johnson & Christy, Phys. Rev. B 6, 4370 (1972)"
+        },
+        "thermal": {
+            "Cp": 129,
+            "Cp_unit": "J/kg-K",
+            "rho": 19300,
+            "rho_unit": "kg/m^3",
+            "kappa": 317,
+            "kappa_unit": "W/m-K",
+            "gamma": 71,
+            "gamma_unit": "J/m^3-K^2",
+            "gamma_description": "Electron heat capacity coefficient (C_e = gamma * T_e)",
+            "G": 2.3e16,
+            "G_unit": "W/m^3-K",
+            "G_description": "Electron-phonon coupling constant",
+            "reference": "Lin et al., Phys. Rev. B 77, 075133 (2008)"
+        }
+    },
+    "Silicon": {
+        "description": "Silicon (Si) - Semiconductor substrate",
+        "optical": {
+            "wavelength": [400, 500, 600, 700, 800, 900, 1000],
+            "n": [5.57, 4.27, 3.96, 3.75, 3.68, 3.63, 3.59],
+            "k": [0.38, 0.05, 0.03, 0.02, 0.006, 0.002, 0.001],
+            "reference": "Green & Keevers, Prog. Photovolt. 3, 189 (1995)"
+        },
+        "thermal": {
+            "Cp": 712,
+            "Cp_unit": "J/kg-K",
+            "rho": 2330,
+            "rho_unit": "kg/m^3",
+            "kappa": 148,
+            "kappa_unit": "W/m-K",
+            "reference": "Glassbrenner & Slack, Phys. Rev. 134, A1058 (1964)"
+        }
+    },
+    "SiO2": {
+        "description": "Silicon Dioxide (SiO2) - Common dielectric layer",
+        "optical": {
+            "wavelength": [400, 500, 600, 700, 800, 900, 1000],
+            "n": [1.47, 1.46, 1.46, 1.45, 1.45, 1.45, 1.45],
+            "k": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+            "reference": "Palik, Handbook of Optical Constants (1998)"
+        },
+        "thermal": {
+            "Cp": 730,
+            "Cp_unit": "J/kg-K",
+            "rho": 2200,
+            "rho_unit": "kg/m^3",
+            "kappa": 1.4,
+            "kappa_unit": "W/m-K",
+            "reference": "Incropera & DeWitt, 7th ed."
+        }
+    }
+}
