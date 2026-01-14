@@ -1,0 +1,81 @@
+{
+    "run_id": "20260114_140022_3dd91c",
+    "experiment_directory": "C:\\Users\\johnn\\PycharmProjects\\JJ_Research_Code_Hub\\01_experiments\\2026-01-14_HZO_Laser_Ionization_Analysis",
+    "start_time": "2026-01-14T14:00:22.114428",
+    "end_time": "2026-01-14T14:11:32.376970",
+    "duration_seconds": 670.26,
+    "system": {
+        "python_version": "3.13.11",
+        "python_executable": "C:\\Users\\johnn\\PycharmProjects\\JJ_Research_Code_Hub\\venv\\Scripts\\python.exe",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "system": "Windows",
+        "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+        "architecture": "AMD64",
+        "cpu_count": 24,
+        "ram_gb": 63.92
+    },
+    "packages": {
+        "numpy": "2.4.1",
+        "scipy": "1.17.0",
+        "matplotlib": "3.10.8",
+        "pandas": "2.3.3",
+        "h5py": "3.15.1",
+        "yaml": "6.0.3"
+    },
+    "git": {
+        "commit_hash": "93c499d0",
+        "branch": "main",
+        "is_dirty": true,
+        "remote_url": "https://github.com/Johnny-Jang-Junwoo/JJ_Research_Code_Hub.git"
+    },
+    "parameters": {
+        "material_name": {
+            "value": "HZO (Hf0.5Zr0.5O2)"
+        },
+        "bandgap": {
+            "value": 5.5,
+            "unit": "eV"
+        },
+        "effective_mass_ratio": {
+            "value": 0.75
+        },
+        "refractive_index": {
+            "value": 2.0
+        },
+        "wavelength": {
+            "value": 800.0,
+            "unit": "nm"
+        },
+        "pulse_energy": {
+            "value": 6.0,
+            "unit": "uJ"
+        },
+        "pulse_duration": {
+            "value": 65.0,
+            "unit": "fs"
+        },
+        "spot_side_length": {
+            "value": 60.0,
+            "unit": "um"
+        },
+        "peak_intensity": {
+            "value": 2564102564102.564,
+            "unit": "W/cm^2"
+        }
+    },
+    "results": {
+        "keldysh_parameter": {
+            "value": 5.188524602254354
+        },
+        "tunneling_probability_factor": {
+            "value": 2.1759148977720773e-11
+        },
+        "electric_field": {
+            "value": 3108014100.1045027,
+            "unit": "V/m"
+        },
+        "ionization_regime": {
+            "value": "Multiphoton Ionization (MPI)"
+        }
+    }
+}

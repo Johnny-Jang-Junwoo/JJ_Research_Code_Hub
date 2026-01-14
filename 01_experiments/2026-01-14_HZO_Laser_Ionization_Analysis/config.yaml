@@ -1,0 +1,65 @@
+# ==============================================================================
+# EXPERIMENT: HZO Laser Ionization Analysis
+# ==============================================================================
+# Author:         Junwoo (Johnny) Jang
+# Date Created:   2026-01-14
+# Description:    Keldysh parameter and tunneling probability analysis for
+#                 ultrafast laser-matter interactions in HZO thin films.
+#
+# Physics:
+#   Keldysh parameter gamma = omega * sqrt(2 * m* * E_g) / (e * E_field)
+#   gamma > 1: Multiphoton ionization regime
+#   gamma < 1: Tunneling ionization regime
+# ==============================================================================
+
+# Metadata
+metadata:
+  experiment_name: "HZO_Laser_Ionization_Analysis"
+  operator: "Junwoo Jang"
+  description: "Keldysh parameter and tunneling probability calculation for laser-HZO interactions"
+  thesis_section: "Chapter X - Laser-Induced Phase Transitions"
+
+# Physical Constants (SI units)
+constants:
+  h_bar: 1.0545718e-34    # Reduced Planck constant [J*s]
+  c: 2.99792458e8         # Speed of light [m/s]
+  eps_0: 8.8541878e-12    # Vacuum permittivity [F/m]
+  e_charge: 1.6021766e-19 # Elementary charge [C]
+  m_e: 9.10938356e-31     # Electron mass [kg]
+
+# HZO Material Properties
+material:
+  name: "HZO (Hf0.5Zr0.5O2)"
+  bandgap_eV: 5.5          # Optical bandgap [eV]
+  effective_mass_ratio: 0.75  # m*/m_e (reduced effective mass)
+  refractive_index: 2.0    # Refractive index at optical frequencies
+  reference: "Literature values for Hf0.5Zr0.5O2 ferroelectric thin films"
+
+# Default Laser Parameters (used when user skips input)
+laser_defaults:
+  wavelength_nm: 800       # Center wavelength [nm]
+  pulse_energy_uJ: 1.0     # Pulse energy [uJ]
+  pulse_duration_fs: 100   # FWHM pulse duration (Gaussian temporal profile) [fs]
+  spot_side_um: 20         # Square flat-top beam side length [um]
+
+# Simulation Parameters
+simulation:
+  intensity_range:
+    min_W_cm2: 1.0e11      # Minimum intensity for curve [W/cm^2]
+    max_W_cm2: 3.0e14      # Maximum intensity for curve [W/cm^2]
+    n_points: 200          # Number of points for theoretical curve
+
+# Plotting Configuration
+plotting:
+  use_latex: false         # Set true if LaTeX is installed
+  style: "thesis"          # Options: thesis, journal, presentation
+  figure_size: [10, 6]     # [width, height] in inches
+  save_figure: true
+  figure_format: "pdf"     # Options: pdf, png, svg
+  dpi: 300
+
+# Regime Classification Thresholds
+classification:
+  multiphoton_threshold: 1.5   # gamma > this => pure multiphoton
+  tunneling_threshold: 0.5     # gamma < this => pure tunneling
+  # Between these values => transition/mixed regime
